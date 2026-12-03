@@ -329,7 +329,7 @@ footer{background:var(--footbg);color:var(--footink);text-align:center;padding:2
 .t-navy .contact .intro a{color:#e3c58e}
 footer b{color:#e8dcc6;font-family:"Cormorant Garamond",Georgia,serif;font-size:1.1rem;font-weight:600}
 @media (max-width:1100px){.wgrid{grid-template-columns:repeat(2,1fr)}.sols{grid-template-columns:1fr 1fr}.sols .sol:last-child{grid-column:1/-1}}
-@media (max-width:900px){.xgrid{grid-template-columns:1fr}.kgrid{grid-template-columns:1fr}}
+@media (max-width:900px){.xgrid{grid-template-columns:1fr}.kgrid{grid-template-columns:1fr}.kside .klead{display:none}}
 @media (max-width:760px){
  .herogrid{min-height:0}.htxt{padding:24px 0 10px}
  .hphoto{height:280px}.hphoto img{height:280px}
