@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ARSA Atelier · Edisi Terbatas Buatan Tangan | Contoh Toko Produk Eksklusif</title>
+<meta name="description" content="Contoh tampilan toko online produk eksklusif edisi terbatas: lookbook koleksi, tas pesanan, dan alur pesanan yang dikirim ke email. Brand dan data fiktif.">
+<link rel="canonical" href="https://yasoftware.trade/demo/toko-eksklusif/">
+<meta property="og:title" content="ARSA Atelier · Edisi Terbatas">
+<meta property="og:image" content="https://yasoftware.trade/demo/toko-eksklusif/img/hero.webp">
+<link rel="icon" href="../../favicon.ico">
+<link rel="preload" href="fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="lux-head" id="luxHead">
+  <nav class="lux-nav left" aria-label="Navigasi kiri">
+    <a href="#koleksi">Koleksi</a>
+    <a href="#kriya">Kriya</a>
+  </nav>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Buka menu"><span></span><span></span></button>
+  <a class="wordmark" href="#atas" id="atas">ARSA<span>Atelier · Est. 2019</span></a>
+  <div class="lux-nav right">
+    <a href="#layanan">Layanan</a>
+    <button type="button" class="bag-btn" id="bagBtn" aria-label="Buka tas pesanan">Tas Pesanan <span class="bag-count" id="bagCount">0</span></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Navigasi seluler"><a href="#koleksi">Koleksi</a><a href="#kriya">Kriya</a><a href="#layanan">Layanan</a></nav>
+</header>
+
+<main>
+<section class="hero">
+  <img class="hero-bg" src="img/hero.webp" width="1280" height="720" alt="Jam tangan mekanik ARSA No. 01 dengan dial champagne di atas kayu jati" fetchpriority="high">
+  <div class="hero-in">
+    <p class="eyebrow">Edisi Terbatas · 01–50 Unit</p>
+    <h1>ARSA <em>No. 01</em><br>Senja di Candi</h1>
+    <p class="hero-sub">Jam tangan mekanik dengan dial champagne dan tali kulit nabati, dirakit tangan di Yogyakarta. Setiap unit diberi nomor seri dan sertifikat.</p>
+    <div class="hero-actions">
+      <a class="lnk" href="#koleksi">Lihat Koleksi <span aria-hidden="true">↓</span></a>
+      <span class="hero-price">Rp18.500.000</span>
+    </div>
+  </div>
+  <div class="hero-side" aria-hidden="true"><span>Koleksi Musim Ini</span><span>MMXXVI</span></div>
+</section>
+
+<section class="craft" id="kriya">
+  <div class="craft-text">
+    <p class="eyebrow">Kriya &amp; Cerita</p>
+    <h2>Dibuat perlahan,<br><em>untuk disimpan lama.</em></h2>
+    <p>Setiap karya ARSA melewati tangan perajin yang sama dari awal hingga akhir. Kami memilih kulit samak nabati dari penyamak lokal, kayu jati bersertifikat, dan merakit setiap komponen dengan teliti selama berminggu-minggu.</p>
+    <div class="craft-stats">
+      <div><b>120</b><span>jam kerja per jam tangan</span></div>
+      <div><b>50</b><span>unit maksimum per edisi</span></div>
+      <div><b>5 th</b><span>garansi pengerjaan</span></div>
+    </div>
+  </div>
+  <figure class="craft-img"><img src="img/craft.webp" width="1152" height="864" loading="lazy" alt="Tangan perajin merakit roda gigi jam tangan"><figcaption>Perakitan manual di bengkel ARSA, Yogyakarta</figcaption></figure>
+</section>
+
+<section class="collection" id="koleksi">
+  <div class="col-head">
+    <p class="eyebrow">Koleksi Eksklusif</p>
+    <h2>Enam karya, <em>jumlah terbatas</em></h2>
+    <p class="col-note">Pilih varian atau tambahkan ukiran inisial, lalu masukkan ke tas pesanan. Pesanan dikirim melalui email dan dikonfirmasi oleh tim kami.</p>
+  </div>
+  <div class="pieces" id="pieces"></div>
+</section>
+
+<section class="service" id="layanan">
+  <div><span class="sv-no">I</span><h3>Pesan lewat email</h3><p>Isi data Anda di tas pesanan, lalu tekan “Kirim Pesanan ke Email”. Ringkasan pesanan dikirim ke Anda dan ke atelier.</p></div>
+  <div><span class="sv-no">II</span><h3>Konfirmasi personal</h3><p>Tim kami membalas dalam 1×24 jam untuk konfirmasi ketersediaan, pembayaran, dan jadwal pengerjaan ukiran.</p></div>
+  <div><span class="sv-no">III</span><h3>Pengiriman berasuransi</h3><p>Setiap karya dikemas dalam kotak kayu dan dikirim dengan asuransi penuh ke seluruh Indonesia.</p></div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-mark">ARSA <em>Atelier</em></div>
+  <p class="foot-addr">Jl. Prawirotaman No. 21, Yogyakarta · atelier@arsa-atelier.example</p>
+  <p class="foot-note">Contoh tampilan website · data fiktif · <a href="https://yasoftware.trade/">YA Consulting</a></p>
+</footer>
+
+<div class="overlay" id="overlay" hidden></div>
+
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+  <div class="drawer-head"><h2 id="drawerTitle">Tas Pesanan</h2><button type="button" class="x" data-close-drawer aria-label="Tutup tas pesanan">✕</button></div>
+  <div class="drawer-body">
+    <div id="bagEmpty" class="bag-empty"><p>Tas pesanan masih kosong.</p><a href="#koleksi" class="lnk" data-close-drawer>Jelajahi koleksi</a></div>
+    <ul class="bag-items" id="bagItems"></ul>
+    <div class="bag-total" id="bagTotal" hidden><span>Total</span><b id="bagTotalVal"></b></div>
+    <form id="orderForm" class="order-form" novalidate hidden>
+      <h3>Data Pemesan</h3>
+      <label>Nama lengkap *<input name="nama" autocomplete="name" required></label>
+      <div class="f2">
+        <label>Email *<input name="email" type="email" autocomplete="email" required></label>
+        <label>Telepon <input name="telepon" type="tel" autocomplete="tel" placeholder="Opsional"></label>
+      </div>
+      <label>Kota tujuan *<input name="kota" autocomplete="address-level2" required></label>
+      <label>Alamat pengiriman *<textarea name="alamat" rows="2" autocomplete="street-address" required></textarea></label>
+      <label>Catatan khusus / ukiran<textarea name="catatan" rows="2" placeholder="Contoh: ukiran inisial, permintaan kemasan hadiah"></textarea></label>
+      <p class="form-err" id="orderErr" role="alert" hidden></p>
+      <button type="submit" class="btn-bronze full">Kirim Pesanan ke Email</button>
+      <p class="sim">Contoh tampilan: pesanan tidak benar-benar dikirim.</p>
+    </form>
+  </div>
+</aside>
+
+<div class="modal" id="emailModal" role="dialog" aria-modal="true" aria-labelledby="emailTitle" aria-hidden="true">
+  <div class="modal-box">
+    <div class="modal-head">
+      <div><p class="eyebrow">Pratinjau Email</p><h2 id="emailTitle">Konfirmasi Pesanan</h2></div>
+      <button type="button" class="x" data-close-modal aria-label="Tutup pratinjau email">✕</button>
+    </div>
+    <div class="mail" id="mailPreview"></div>
+    <div class="modal-actions">
+      <a class="btn-bronze" id="mailtoBtn" href="#">Buka di Aplikasi Email</a>
+      <button type="button" class="btn-line" id="copyMail">Salin Ringkasan Email</button>
+      <button type="button" class="btn-line" data-close-modal>Selesai</button>
+    </div>
+    <p class="sim">Alur pesanan berbasis email: email yang sama terkirim ke pemilik toko dan ke pelanggan.</p>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
