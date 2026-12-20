@@ -15,4 +15,7 @@
   <url><loc>https://yasoftware.trade/layanan/ya-dashboard-sap-odoo/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://yasoftware.trade/privacy.html</loc><changefreq>monthly</changefreq><priority>0.2</priority></url>
   <url><loc>https://yasoftware.trade/ya-consulting-privacy.html</loc><changefreq>monthly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://yasoftware.trade/demo/florist/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://yasoftware.trade/demo/toko-kue/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://yasoftware.trade/demo/nail-eyelash/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
 </urlset>
