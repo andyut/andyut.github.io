@@ -587,3 +587,6 @@ body.lb-on .fab{display:none}
   }
   .t-navy .hero .hbtns{padding-right:64px}
 }
+
+/* tombol galeri demo mockup */
+.t-navy .cb .btns .btn.btn-demo-all{color:#127475;font-weight:700}.t-navy .cb .btns .btn.btn-demo-all:hover{color:#0d5a5b;text-decoration:underline}
