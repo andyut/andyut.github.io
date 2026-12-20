@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE5EC"/><stop offset="1" stop-color="#FFF3D6"/></linearGradient></defs><rect width="400" height="300" fill="url(#bg)"/><circle cx="40" cy="50" r="6" fill="#fff"/><circle cx="360" cy="40" r="5" fill="#fff"/><circle cx="350" cy="250" r="7" fill="#fff"/><circle cx="50" cy="250" r="4" fill="#fff"/><circle cx="30" cy="150" r="3" fill="#fff"/>
+<ellipse cx="200" cy="255" rx="140" ry="20" fill="#fff" opacity=".8"/>
+<ellipse cx="200" cy="245" rx="120" ry="14" fill="#F6D7B0"/>
+<rect x="105" y="130" width="190" height="110" rx="22" fill="#FFD6E0"/>
+<path d="M105 150 q16 22 32 0 q16 22 32 0 q16 22 32 0 q16 22 32 0 q16 22 32 0 q16 22 30 0 v-20 h-190 z" fill="#FFF6F8"/>
+<ellipse cx="200" cy="130" rx="95" ry="26" fill="#FFEAF0"/>
+<ellipse cx="200" cy="128" rx="70" ry="17" fill="#FFF8FA"/>
+<g><circle cx="160" cy="118" r="11" fill="#FF8FAB"/><circle cx="200" cy="112" r="12" fill="#B8E0D2"/><circle cx="240" cy="118" r="11" fill="#CDB4F6"/><circle cx="160" cy="114" r="4" fill="#fff" opacity=".7"/></g>
+<path d="M200 100 v-22" stroke="#9A6700" stroke-width="3" stroke-linecap="round"/><path d="M200 70 q-4 -8 0 -14 q4 6 0 14z" fill="#FFB703"/>
+<g stroke="#7A4B3A" stroke-width="3.3000000000000003" stroke-linecap="round" fill="none"><path d="M184.6 185 q4.4 5.5 8.8 0"/><path d="M206.6 185 q4.4 5.5 8.8 0"/></g><ellipse cx="175.8" cy="193.8" rx="7.700000000000001" ry="4.4" fill="#FF9EB5" opacity=".7"/><ellipse cx="224.2" cy="193.8" rx="7.700000000000001" ry="4.4" fill="#FF9EB5" opacity=".7"/><path d="M195.6 194.9 q4.4 4.4 8.8 0" stroke="#7A4B3A" stroke-width="2.75" fill="none" stroke-linecap="round"/><text x="200" y="228" font-family="Fredoka, Nunito, sans-serif" font-size="15" fill="#C2567A" text-anchor="middle">Happy Birthday</text></svg>
